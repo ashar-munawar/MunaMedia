@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Web Design Agency</title>
+    <meta name="description" content="Aesthetic and visually-appealing AI powered web design agency.">
+    <!-- Using Inter font to match the aesthetic, clean typography of Google and Apple -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Muna Media</div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <button class="nav-btn">Start Project</button>
+    </nav>
+
+    <main class="hero-section">
+        <video autoplay loop muted playsinline class="hero-video">
+            <source src="photos/background.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="clients-badge fade-in-up">
+                <div class="avatars">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client 1" class="avatar">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client 2" class="avatar">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client 3" class="avatar">
+                    <div class="avatar more-avatar">+</div>
+                </div>
+                <span class="clients-text"><strong>56+</strong> Satisfied Clients</span>
+            </div>
+            <h1 class="hero-title fade-in-up delay-1">
+                Build websites that<br><span class="text-gradient">10x conversions</span> right away
+            </h1>
+            <p class="hero-subtitle fade-in-up delay-2">
+                We combine artificial intelligence with premium design to create stunning, high-performance websites for
+                the modern era.
+            </p>
+            <div class="hero-buttons fade-in-up delay-3">
+                <button class="btn btn-primary">Book a Vision Call</button>
+                <button class="btn btn-secondary">Explore Our Work</button>
+            </div>
+        </div>
+    </main>
+
+    <section id="services" class="section">
+        <div class="section-container">
+            <div class="services-zigzag">
+                <!-- Row 1 -->
+                <div class="zigzag-item">
+                    <div class="zigzag-text">
+                        <h2>AI-Crafted Websites That <span class="text-gradient">Convert Visitors</span></h2>
+                        <p>We are a web design agency that builds high-performing websites that
+                            are proven to convert. Every layout, color, and element is optimized for maximum engagement
+                            and business results.</p>
+                        <a href="#" class="btn-link">Convert More ↗</a>
+                    </div>
+                    <div class="zigzag-visual">
+                        <img src="photos/img1.jpeg" alt="AI-Crafted Websites"
+                            style="width: 100%; height: auto; border-radius: 24px; object-fit: cover; border: 1px solid rgba(255, 255, 255, 0.1);">
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="zigzag-item reverse">
+                    <div class="zigzag-text">
+                        <h2>AI Workflows That Save <span class="text-gradient">Time and Money</span></h2>
+                        <p>Your website doesn't stay static. Our AI continuously monitors user behavior and adjusts
+                            layouts, content placement, and calls-to-action to improve performance over time—completely
+                            autonomously.</p>
+                        <a href="#" class="btn-link">Implement Now ↗</a>
+                    </div>
+                    <div class="zigzag-visual">
+                        <img src="photos/img2.jpeg" alt="AI Workflows"
+                            style="width: 100%; height: auto; border-radius: 24px; object-fit: cover; border: 1px solid rgba(255, 255, 255, 0.1);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="page-breaker">
+        <div class="breaker-line"></div>
+    </div>
+
+    <section id="muna-effect" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">&#x2022;&nbsp; Testimonials</span>
+                <h2>See the <span class="text-gradient">Muna effect</span></h2>
+                <p>Real results from real clients. See how our AI-driven designs have transformed businesses and
+                    skyrocketed conversions.</p>
+            </div>
+            <div class="testimonial-wrapper">
+                <!-- Left: Large Landscape Video -->
+                <div class="testimonial-card t-landscape">
+                    <img src="photos/img1.jpeg" alt="Jack & Nicole - Ripple Media" class="testimonial-img">
+                    <div class="t-badges">
+                        <div class="t-badge-name">JACK &amp; NICOLE</div>
+                        <div class="t-badge-brand">RIPPLE MEDIA</div>
+                    </div>
+                    <div class="play-btn">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 5V19L19 12L8 5Z" fill="#007bff" />
+                        </svg>
+                    </div>
+                    <div class="t-controls">
+                        <span class="t-dot"></span>
+                        <button class="t-ctrl-btn" aria-label="Play">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5V19L19 12L8 5Z" fill="white" />
+                            </svg>
+                        </button>
+                        <div class="t-progress-track">
+                            <div class="t-progress-fill"></div>
+                        </div>
+                        <button class="t-ctrl-btn" aria-label="Fullscreen">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path
+                                    d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <!-- Right: Smaller Portrait Video -->
+                <div class="testimonial-card t-portrait">
+                    <img src="photos/img2.jpeg" alt="Sammy - Raui Productions" class="testimonial-img">
+                    <div class="t-badges">
+                        <div class="t-badge-name">SAMMY</div>
+                        <div class="t-badge-brand">RAUI PRODUCTIONS</div>
+                    </div>
+                    <div class="play-btn">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 5V19L19 12L8 5Z" fill="#007bff" />
+                        </svg>
+                    </div>
+                    <div class="t-controls">
+                        <span class="t-dot"></span>
+                        <button class="t-ctrl-btn" aria-label="Play">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M8 5V19L19 12L8 5Z" fill="white" />
+                            </svg>
+                        </button>
+                        <div class="t-progress-track">
+                            <div class="t-progress-fill"></div>
+                        </div>
+                        <button class="t-ctrl-btn" aria-label="Fullscreen">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path
+                                    d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Featured <span class="text-gradient">Work</span></h2>
+                <p>A glimpse into our recent high-performance deliveries.</p>
+            </div>
+            <div class="grid work-grid">
+                <div class="glass-card work-card has-video">
+                    <video autoplay loop muted playsinline
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; z-index: -1;">
+                        <source src="photos/p2.mp4" type="video/mp4">
+                    </video>
+                    <div class="work-overlay"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,1) 0%, transparent 60%); z-index: 0;">
+                    </div>
+                    <div class="work-content" style="position: relative; z-index: 1;">
+                        <h3>TechFlow SaaS</h3>
+                        <p>Increased MRR by 40% through an AI-driven UX overhaul and smart funnels.</p>
+                    </div>
+                </div>
+                <div class="glass-card work-card has-video">
+                    <video autoplay loop muted playsinline
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; z-index: -1;">
+                        <source src="photos/p1.mp4" type="video/mp4">
+                    </video>
+                    <div class="work-overlay"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,1) 0%, transparent 60%); z-index: 0;">
+                    </div>
+                    <div class="work-content" style="position: relative; z-index: 1;">
+                        <h3>DM CLEAN Detailing</h3>
+                        <p>Drove 4x more customers after deploying his AI website.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="page-breaker">
+        <div class="breaker-line"></div>
+    </div>
+
+    <section id="reviews" class="section">
+        <div class="section-container">
+            <div class="reviews-container">
+                <div class="reviews-left">
+                <span class="section-badge">&#x2022;&nbsp; Reviews</span>
+                    <h2 class="hero-title"
+                        style="font-size: clamp(2rem, 4vw, 3.5rem); text-align: left; margin-bottom: 1.5rem; font-weight: 300;">
+                        What Our Clients<br>Say <span class="text-gradient">About Us</span>
+                    </h2>
+                    <p class="hero-subtitle" style="text-align: left; margin: 0 0 2.5rem 0; max-width: 400px;">
+                        We pride ourselves on delivering exceptional results, but don't just take our word for it.
+                    </p>
+                </div>
+
+                <div class="reviews-right">
+                    <div class="reviews-marquee">
+                        <div class="reviews-column scroll-up">
+                            <!-- Original 3 Reviews -->
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Daniel"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Daniel Harris</h4>
+                                        <span>Founder at SparkMedia</span>
+                                    </div>
+                                </div>
+                                <h5>"Professional and Reliable"</h5>
+                                <p>The Muna team made the entire process seamless, delivering outstanding results on
+                                    time.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Sarah M</h4>
+                                        <span>CEO of Innovatech</span>
+                                    </div>
+                                </div>
+                                <h5>"Exceptional Service!"</h5>
+                                <p>Muna Media delivered solutions that exceeded our expectations and transformed our
+                                    brand.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Mike" class="avatar">
+                                    <div class="author-info">
+                                        <h4>Mike Davis</h4>
+                                        <span>CMO at Vertex</span>
+                                    </div>
+                                </div>
+                                <h5>"Increased Our Sales"</h5>
+                                <p>Working with Ashir and his team skyrocketed our conversions by 40% within the first
+                                    month.</p>
+                            </div>
+                            <!-- Duplicated 3 Reviews for Infinite Loop -->
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Daniel"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Daniel Harris</h4>
+                                        <span>Founder at SparkMedia</span>
+                                    </div>
+                                </div>
+                                <h5>"Professional and Reliable"</h5>
+                                <p>The Muna team made the entire process seamless, delivering outstanding results on
+                                    time.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Sarah M</h4>
+                                        <span>CEO of Innovatech</span>
+                                    </div>
+                                </div>
+                                <h5>"Exceptional Service!"</h5>
+                                <p>Muna Media delivered solutions that exceeded our expectations and transformed our
+                                    brand.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Mike" class="avatar">
+                                    <div class="author-info">
+                                        <h4>Mike Davis</h4>
+                                        <span>CMO at Vertex</span>
+                                    </div>
+                                </div>
+                                <h5>"Increased Our Sales"</h5>
+                                <p>Working with Ashir and his team skyrocketed our conversions by 40% within the first
+                                    month.</p>
+                            </div>
+                            <!-- Third Set of Reviews -->
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Daniel"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Daniel Harris</h4>
+                                        <span>Founder at SparkMedia</span>
+                                    </div>
+                                </div>
+                                <h5>"Professional and Reliable"</h5>
+                                <p>The Muna team made the entire process seamless, delivering outstanding results on
+                                    time.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Sarah M</h4>
+                                        <span>CEO of Innovatech</span>
+                                    </div>
+                                </div>
+                                <h5>"Exceptional Service!"</h5>
+                                <p>Muna Media delivered solutions that exceeded our expectations and transformed our
+                                    brand.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Mike" class="avatar">
+                                    <div class="author-info">
+                                        <h4>Mike Davis</h4>
+                                        <span>CMO at Vertex</span>
+                                    </div>
+                                </div>
+                                <h5>"Increased Our Sales"</h5>
+                                <p>Working with Ashir and his team skyrocketed our conversions by 40% within the first
+                                    month.</p>
+                            </div>
+                        </div>
+
+                        <div class="reviews-column scroll-down">
+                            <!-- Original 3 Reviews -->
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Amanda"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Amanda J</h4>
+                                        <span>Creative Lead at BlueWave</span>
+                                    </div>
+                                </div>
+                                <h5>"Remarkable Detail"</h5>
+                                <p>Every aspect of our brand was handled with care and precision by Ashir and his team.
+                                </p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Chris"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Chris W</h4>
+                                        <span>Founder of Horizon Edge</span>
+                                    </div>
+                                </div>
+                                <h5>"Fantastic Collaboration"</h5>
+                                <p>Ashir Munawar made the collaboration process smooth and enjoyable, delivering
+                                    excellent results.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Jessica"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Jessica T</h4>
+                                        <span>Product Designer</span>
+                                    </div>
+                                </div>
+                                <h5>"Next Level Aesthetics"</h5>
+                                <p>Their attention to detail and understanding of modern glassmorphism design is simply
+                                    unmatched in the industry.</p>
+                            </div>
+                            <!-- Duplicated 3 Reviews for Infinite Loop -->
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Amanda"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Amanda J</h4>
+                                        <span>Creative Lead at BlueWave</span>
+                                    </div>
+                                </div>
+                                <h5>"Remarkable Detail"</h5>
+                                <p>Every aspect of our brand was handled with care and precision by Ashir and his team.
+                                </p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Chris"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Chris W</h4>
+                                        <span>Founder of Horizon Edge</span>
+                                    </div>
+                                </div>
+                                <h5>"Fantastic Collaboration"</h5>
+                                <p>Ashir Munawar made the collaboration process smooth and enjoyable, delivering
+                                    excellent results.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Jessica"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Jessica T</h4>
+                                        <span>Product Designer</span>
+                                    </div>
+                                </div>
+                                <h5>"Next Level Aesthetics"</h5>
+                                <p>Their attention to detail and understanding of modern glassmorphism design is simply
+                                    unmatched in the industry.</p>
+                            </div>
+                            <!-- Third Set of Reviews -->
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Amanda"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Amanda J</h4>
+                                        <span>Creative Lead at BlueWave</span>
+                                    </div>
+                                </div>
+                                <h5>"Remarkable Detail"</h5>
+                                <p>Every aspect of our brand was handled with care and precision by Ashir and his team.
+                                </p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Chris"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Chris W</h4>
+                                        <span>Founder of Horizon Edge</span>
+                                    </div>
+                                </div>
+                                <h5>"Fantastic Collaboration"</h5>
+                                <p>Ashir Munawar made the collaboration process smooth and enjoyable, delivering
+                                    excellent results.</p>
+                            </div>
+                            <div class="glass-card review-card">
+                                <div class="review-author">
+                                    <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Jessica"
+                                        class="avatar">
+                                    <div class="author-info">
+                                        <h4>Jessica T</h4>
+                                        <span>Product Designer</span>
+                                    </div>
+                                </div>
+                                <h5>"Next Level Aesthetics"</h5>
+                                <p>Their attention to detail and understanding of modern glassmorphism design is simply
+                                    unmatched in the industry.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="section-container">
+            <div class="grid about-grid">
+                <div class="about-text">
+                    <h2>Why choose <span class="text-gradient">Muna Media</span>?</h2>
+                    <p>We don't just build websites; we build dynamic, scalable digital ecosystems. By integrating
+                        cutting-edge artificial intelligence into our design process, we deliver platforms that are not
+                        only visually premium but completely optimized for engagement.</p>
+                    <p>Stop settling for average conversions. Let our intelligent workflows scale your brand today.</p>
+                    <button class="btn btn-primary" style="margin-top: 1.5rem;">Start Your Project</button>
+                </div>
+                <div class="glass-card about-stats" style="background: linear-gradient(to right, rgba(0, 50, 160, 0.25) 0%, rgba(255,255,255,0.03) 40%, rgba(255,255,255,0.03) 60%, rgba(0, 50, 160, 0.25) 100%); border-color: rgba(0, 80, 220, 0.2);">
+                    <div class="stat">
+                        <h4>10x</h4>
+                        <p>Average Conversion Boost</p>
+                    </div>
+                    <div class="stat">
+                        <h4>24/7</h4>
+                        <p>AI Performance Monitoring</p>
+                    </div>
+                    <div class="stat">
+                        <h4>99%</h4>
+                        <p>Client Satisfaction Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="page-breaker">
+        <div class="breaker-line"></div>
+    </div>
+
+    <section class="section">
+        <div class="section-container">
+            <div class="cta-wrapper"
+                style="position: relative; border-radius: 24px; overflow: hidden; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);">
+                <video autoplay loop muted playsinline
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: none;">
+                    <source src="photos/CTAbg.mp4" type="video/mp4">
+                </video>
+                <div class="glass-card cta-box"
+                    style="text-align: center; padding: 5rem 2rem; position: relative; z-index: 1; background: rgba(0, 0, 0, 0.25); border: none;">
+                    <span class="section-badge" style="margin-bottom: 1.5rem;">&#x2022;&nbsp; Let's Work Together</span>
+                    <h2
+                        style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem; font-weight: 300; letter-spacing: -0.03em;">
+                        Ready to Transform Your <span class="text-gradient">Digital Presence?</span></h2>
+                    <p
+                        style="color: rgba(255, 255, 255, 0.85); max-width: 600px; margin: 0 auto 2.5rem auto; font-size: 1.1rem; line-height: 1.6;">
+                        Join dozens of other brands that have completely optimized their conversions and user engagement
+                        with our AI-driven workflows.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">Start Your Project</button>
+                        <button class="btn btn-secondary">Contact Us</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-gradient">
+            <div class="section-container">
+                <div class="footer-top">
+                    <!-- Brand Column -->
+                    <div class="footer-brand">
+                        <div class="logo" style="font-size: 1.4rem; margin-bottom: 1rem;">Muna Media</div>
+                        <p class="footer-desc">AI-powered web design that converts. We build premium digital experiences engineered for growth.</p>
+                        <div class="footer-socials">
+                            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                            <a href="#" class="social-link" aria-label="Instagram">&#9679;</a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                            <a href="#" class="social-link" aria-label="YouTube">&#9654;</a>
+                        </div>
+                    </div>
+                    <!-- Navigation Column -->
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Navigation</h5>
+                        <ul class="footer-links">
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#muna-effect">Case Studies</a></li>
+                            <li><a href="#work">Featured Work</a></li>
+                            <li><a href="#reviews">Reviews</a></li>
+                            <li><a href="#about">About Us</a></li>
+                        </ul>
+                    </div>
+                    <!-- Services Column -->
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Services</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">AI Web Design</a></li>
+                            <li><a href="#">Conversion Funnels</a></li>
+                            <li><a href="#">Automation Workflows</a></li>
+                            <li><a href="#">Brand Identity</a></li>
+                            <li><a href="#">SEO &amp; Performance</a></li>
+                        </ul>
+                    </div>
+                    <!-- Contact Column -->
+                    <div class="footer-col">
+                        <h5 class="footer-col-title">Get in Touch</h5>
+                        <ul class="footer-links">
+                            <li><a href="mailto:hello@munamedia.com">hello@munamedia.com</a></li>
+                            <li><a href="#">Book a Call</a></li>
+                            <li><a href="#">Start a Project</a></li>
+                        </ul>
+                        <button class="btn btn-primary" style="margin-top: 1.5rem; padding: 0.75rem 1.5rem; font-size: 0.9rem;">Start Project ↗</button>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Muna Media. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
